@@ -1,0 +1,6 @@
+<svg id="amark-svg" viewBox="-2.5 20.5 84 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="28,60 18,72 38,72" fill="#B07835" opacity="0.85"></polygon>
+      <line id="amark-beam" x1="8" y1="60" x2="68" y2="60" stroke="#1C1917" stroke-width="3" stroke-linecap="round"></line>
+      <circle id="amark-left" cx="8" cy="60" r="4" fill="#B07835"></circle>
+      <circle id="amark-right" cx="68" cy="60" r="7" fill="#1C1917"></circle>
+    </svg>
